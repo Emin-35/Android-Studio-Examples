@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#ECA339"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Week_01"
+        android:textStyle="bold|italic"
+        android:textSize="30sp"
+        android:textColor="#FFFFFF"
+        android:textAlignment="viewStart"
+        android:background="#5618C5"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CMPE 408 Lab 2"
+        android:textStyle="bold|italic"
+        android:textSize="40sp"
+        android:textColor="#E91E63"
+        android:textAlignment="center"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sum of Numbers"
+        android:textStyle="bold|italic"
+        android:textSize="40sp"
+        android:textColor="#9C27B0"
+        android:textAlignment="center"
+        />
+    <EditText
+        android:id="@+id/inputFirstNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Your First Number"
+        android:textSize="25sp"
+        android:inputType="number"
+        />
+    <EditText
+        android:id="@+id/inputSecondNumber"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter Your Second Number"
+        android:textSize="25sp"
+        android:inputType="number"
+        />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Your Operator"
+        android:textStyle="bold|italic"
+        android:textSize="30sp"
+        android:textColor="#E91E63"
+        android:textAlignment="center"
+        />
+
+    <Button
+        android:id="@+id/btnAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add (+)"
+        android:textColor="#000000"
+        android:textSize="15sp"
+        android:onClick="Calculator"
+        android:tag="+"
+        />
+
+    <Button
+        android:id="@+id/btnSub"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sub (-)"
+        android:textColor="#000000"
+        android:textSize="15sp"
+        android:onClick="Calculator"
+        android:tag="-"
+        />
+    <Button
+        android:id="@+id/btnMul"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mul (*)"
+        android:textColor="#000000"
+        android:textSize="15sp"
+        android:onClick="Calculator"
+        android:tag="*"
+        />
+    <Button
+        android:id="@+id/btnDiv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Div (/)"
+        android:textColor="#000000"
+        android:textSize="15sp"
+        android:onClick="Calculator"
+        android:tag="/"
+        />
+
+    <TextView
+        android:id="@+id/txtDisplay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Your answer is:"
+        android:textStyle="bold|italic"
+        android:textSize="30sp"
+        android:textColor="#E91E63"
+        android:textAlignment="viewStart"
+        />
+    <Button
+        android:id="@+id/btnRes"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RESET"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:onClick="resetCalculator"
+        />
+
+</LinearLayout>

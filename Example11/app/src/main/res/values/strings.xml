@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Example 11</string>
+    <string name="coffee_addons">What else in your Coffee?</string>
+    <string name="cream">Cream</string>
+    <string name="sugar">Sugar</string>
+    <string name="milk">Milk</string>
+    <string name="extra">Extra</string>
+    <string name="pay">Pay</string>
+</resources>

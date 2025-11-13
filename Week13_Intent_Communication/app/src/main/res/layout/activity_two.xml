@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#8E2CFD"
+        android:text="Activity Two"
+        android:textColor="#ffffffff"
+        android:textSize="30sp" />
+
+    <EditText
+        android:id="@+id/etDataReceived"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Data reveived..." />
+
+    <Button
+        android:id="@+id/btnDone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Done - Callback"
+        android:onClick="done" />
+
+</LinearLayout>

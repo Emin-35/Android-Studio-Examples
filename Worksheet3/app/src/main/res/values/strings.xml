@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Worksheet3</string>
+    <string name="type_coffee">What kind of coffee</string>
+    <string name="espresso">Espresso</string>
+    <string name="decaf">Decaf</string>
+    <string name="turkish">Turkish Coffee</string>
+    <string name="label_coffee">What else in your coffee?</string>
+    <string name="cream">Cream</string>
+    <string name="sugar">Sugar</string>
+    <string name="milk">Milk</string>
+    <string name="extra">Extra</string>
+    <string name="pay">Pay</string>
+    <string name="reset">Reset</string>
+    <string name="exit">Exit</string>
+    <string name="toast">Toast</string>
+</resources>

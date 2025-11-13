@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="6dp"
+    android:orientation="vertical" >
+    <TextView
+        android:id="@+id/typeCoffee"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#ff993300"
+        android:text="@string/type_coffee"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- RadioGroup for Radio Buttons -->
+    <RadioGroup
+        android:id="@+id/radioGroupCoffeeType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        >
+        <!-- Table rows for each option -->
+        <TableRow>
+            <RadioButton
+                android:id="@+id/radEspresso"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/espresso"
+                />
+
+            <!-- inputType,focusable,clickable,longClickable makes the text unchangeable -->
+            <EditText
+                android:layout_width="260dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:inputType="none"
+                android:focusable="false"
+                android:clickable="false"
+                android:longClickable="false"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:inputType="none"
+                android:focusable="false"
+                android:clickable="false"
+                android:longClickable="false"
+                android:text="100" />
+        </TableRow>
+
+        <TableRow>
+            <RadioButton
+                android:id="@+id/radDecaf"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/decaf" />
+
+            <EditText
+                android:layout_width="280dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:inputType="none"
+                android:focusable="false"
+                android:clickable="false"
+                android:longClickable="false"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:inputType="none"
+                android:focusable="false"
+                android:clickable="false"
+                android:longClickable="false"
+                android:text="150" />
+        </TableRow>
+
+        <TableRow>
+            <RadioButton
+                android:id="@+id/radTurkish"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/turkish" />
+
+            <EditText
+                android:layout_width="220dp"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:inputType="none"
+                android:focusable="false"
+                android:clickable="false"
+                android:longClickable="false"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:inputType="none"
+                android:focusable="false"
+                android:clickable="false"
+                android:longClickable="false"
+                android:text="250" />
+        </TableRow>
+
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/labelCoffee"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#ff993300"
+        android:text="@string/label_coffee"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+    <CheckBox
+        android:id="@+id/chkCream"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/cream"
+        android:textStyle="bold" />
+    <CheckBox
+        android:id="@+id/chkSugar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/sugar"
+        android:textStyle="bold" />
+
+    <!-- Layout for buttons -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        >
+        <Button
+            android:id="@+id/btnPay"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/pay"
+            android:textStyle="bold" />
+        <Button
+            android:id="@+id/btnReset"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/reset"
+            android:textStyle="bold" />
+        <Button
+            android:id="@+id/btnExit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/exit"
+            android:textStyle="bold" />
+        <Button
+            android:id="@+id/btnToast"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/toast"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/totalCups"
+            android:layout_width="35dp"
+            android:layout_height="wrap_content"
+            android:background="#38BBE3"
+            android:textSize="23sp"
+            android:inputType="number"
+            android:text="1" />
+
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/imgView1"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:src="@drawable/coffee_cover" >
+    </ImageView>
+
+</LinearLayout>

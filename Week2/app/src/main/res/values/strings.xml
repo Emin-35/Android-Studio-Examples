@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Week2</string>
+    <string name="txtMsg">Test Layouts of Mobile</string>
+    <string name="btnSubmit">Submit</string>
+    <string name="btnReset">Reset</string>
+    <string name="btnExit">Exit</string>
+</resources>

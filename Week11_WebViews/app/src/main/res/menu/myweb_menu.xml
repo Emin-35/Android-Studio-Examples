@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+By right clicking res file and creating a new Resource File, choosing Menu file
+It creates automatically
+ -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <!--
+    orderInCategory shows first which on is lowest
+    Always shows all the time
+    Never wont shows
+    If Room shows if there is enough space
+    -->
+    <item
+        android:id="@+id/back_page"
+        android:orderInCategory="100"
+        app:showAsAction="always"
+        android:title="Back Page"
+        />
+    <item
+        android:id="@+id/forward_page"
+        android:orderInCategory="110"
+        app:showAsAction="always"
+        android:title="Forward Page"
+        />
+    <item
+        android:id="@+id/reload_page"
+        android:orderInCategory="120"
+        app:showAsAction="never"
+        android:title="Reload Page"
+        />
+    <item
+        android:id="@+id/zoom_in"
+        android:orderInCategory="130"
+        app:showAsAction="always"
+        android:title="Zoom In"
+        />
+    <item
+        android:id="@+id/zoom_out"
+        android:orderInCategory="140"
+        app:showAsAction="ifRoom"
+        android:title="Zoom Out"
+        />
+</menu>
